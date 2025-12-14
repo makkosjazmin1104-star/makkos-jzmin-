@@ -1,0 +1,37 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_button_event" id="N2(1gy@p/0tE^UT^.L-?" x="0" y="0"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="device_show_number" id="Ex*|;,)U}Hy.Gpkf$LnB"><value name="number"><shadow type="math_number" id="N~p!#ypz4FDbdqF1)FS;"><field name="NUM">1</field></shadow></value><next><block type="device_pause" id="]IR@jh?xjsem2_t@nzUl"><value name="pause"><shadow type="timePicker" id="c@*ebvg(wQPzG}FN(l)]"><field name="ms">100</field></shadow></value><next><block type="device_show_number" id="P_IyPzOkS67RrQ%t/(;`"><value name="number"><shadow type="math_number" id="]Ue3p[iLMztGhQ)N#,QM"><field name="NUM">2</field></shadow></value><next><block type="device_pause" id="sCYi{5b^*6W()]Cm8RZH"><value name="pause"><shadow type="timePicker" id="YSm3uv9JLpHeVCVKEL!z"><field name="ms">100</field></shadow></value><next><block type="device_show_number" id="W9E[l~}c1~Ks7Y%2/:z%"><value name="number"><shadow type="math_number" id=":dbo=(U,!Gxa?4ofd}=K"><field name="NUM">3</field></shadow></value><next><block type="device_show_leds" id="P:Po.-`t2{0$]@R$7HcB"><field name="LEDS">`
+        # # # # # 
+        # # . . . 
+        # . . . . 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id=";dC[l@GWB3]n4f5)AMyL"><field name="LEDS">`
+        # # # # # 
+        # # # # . 
+        # # . . . 
+        # . . . . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="ik-G!zJZ2(W4KhOw|(rd"><field name="LEDS">`
+        # # # # # 
+        # # # # # 
+        # # # # . 
+        # # # . . 
+        # . . . .
+        `</field><next><block type="device_show_leds" id="VyiyQIhU:T(hDLe[[qV9"><field name="LEDS">`
+        # # # # # 
+        # # # # # 
+        # # # # # 
+        # # # # . 
+        # # . . .
+        `</field><next><block type="device_show_leds" id="~~o}!jS.5(]#o_thg|7c"><field name="LEDS">`
+        # # # # # 
+        # # # # # 
+        # # # # # 
+        # # # # # 
+        # # # # #
+        `</field><next><block type="device_clear_display" id="*{Hp;pX_wiTw[PkicQ2d"><next><block type="music_playable_play_default_bkg" id="mlKXe2[:5hs:zF6Okll["><field name="playbackMode">music.PlaybackMode.InBackground</field><value name="toPlay"><shadow type="device_builtin_melody_playable" id="8gsvO#0aBc+rOeH$_!hg"><field name="melody">Melodies.Dadadadum</field></shadow></value><next><block type="basic_show_icon" id="`_Fnh2RukGH1b!}LKQ/1"><field name="i">IconNames.Happy</field></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block><block type="device_show_leds" id="AqUhRFa!;XX-697~6H|!" disabled-reasons="pxt_automatic_disabled" x="-193" y="178"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        # . # # # 
+        . # # # .
+        `</field></block></xml>
